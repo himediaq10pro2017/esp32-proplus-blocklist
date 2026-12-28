@@ -1,0 +1,37 @@
+name: Publish HaGeZi Pro++ blocklist
+
+on:
+  schedule:
+    - cron: '23 17 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/blocklist.yml
+      - build_blocklist.py
+      - publish_blocklist.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-blocklist
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Build and verify the list
+        run: python3 publish_blocklist.py
+      - name: Publish changed list
+        run: |
+          git add -- blocklist.bin blocklist-sources.txt
+          if git diff --cached --quiet; then
+            echo 'Blocklist contents unchanged'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh HaGeZi Pro++ blocklist'
+          git push origin HEAD:main
