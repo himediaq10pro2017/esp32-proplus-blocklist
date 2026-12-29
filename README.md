@@ -6,7 +6,7 @@ This repository builds an ADBL v2 blocklist for compatible ESP32 firmware. It co
 - Exact source revisions: [blocklist-sources.txt](blocklist-sources.txt)
 - Build recipe: [.github/workflows/blocklist.yml](.github/workflows/blocklist.yml)
 
-GitHub Actions requests a daily build at 00:23 Vietnam time (17:23 UTC the previous day). GitHub may delay scheduled builds. If downloading a source or validating the output fails, the previous published list remains available.
+GitHub Actions requests a daily build at 16:23 Vietnam time (09:23 UTC), 9 hours and 37 minutes before the 02:00 device update. GitHub may delay scheduled builds. If downloading a source or validating the output fails, the previous published list remains available.
 
 ## Source and licenses
 
