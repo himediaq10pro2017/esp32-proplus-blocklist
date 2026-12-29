@@ -1,3 +1,3 @@
-https://raw.githubusercontent.com/hagezi/dns-blocklists/c80e2fac15f442e0f00a69a5eb7b41187561d7f3/wildcard/pro.plus-onlydomains.txt
+https://raw.githubusercontent.com/hagezi/dns-blocklists/677cb36b126b418776c7ea90185cf33f7064450f/wildcard/pro.plus-onlydomains.txt
 https://raw.githubusercontent.com/StevenBlack/hosts/0097ddebeced34b7fbd7bebf014116606ad800b8/hosts
-https://raw.githubusercontent.com/bigdargon/hostsVN/0c51a6948e6c6161d9d004dd91449cc7f5a66485/hosts
+https://raw.githubusercontent.com/bigdargon/hostsVN/be4bb6002f0ad2d46b4d1d9b746427ed25446b49/hosts
